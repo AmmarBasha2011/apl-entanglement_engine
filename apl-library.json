@@ -1,0 +1,20 @@
+{
+  "name": "entanglement_engine",
+  "package": "entanglement-engine",
+  "version": "1.0.0",
+  "title": "مكتبة entanglement_engine للغة APL",
+  "description": "مكتبة entanglement_engine للغة APL. كلمات عربية للغة APL تلف حزمة entanglement_engine.",
+  "entry": "entanglement_engine_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "entanglement-engine"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "entanglement_engine"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-entanglement_engine"
+}
