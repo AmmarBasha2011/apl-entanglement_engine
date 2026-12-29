@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة entanglement_engine للغة APL
 
 مكتبة entanglement_engine للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `entanglement_engine`.
